@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Asesoría Financiera</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>💰 Asesoría Financiera PRO</h1>
+            <p>Tu camino hacia la libertad económica.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Transforma tus finanzas en 7 días</h2>
+                <p>Deja de preocuparte por el dinero. Nuestro equipo de expertos te guiará con un plan 100% personalizado para optimizar tus gastos, ahorrar e invertir de manera inteligente.</p>
+                <div class="cta-box">
+                    <p>¡Agenda una consulta gratuita hoy mismo!</p>
+                    <a href="#contacto" class="button">Quiero mi Asesoría Gratuita</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h3>Lo que obtendrás:</h3>
+                <ul>
+                    <li>✅  **Análisis** de tu situación actual.</li>
+                    <li>✅  **Estrategia** de ahorro efectiva.</li>
+                    <li>✅  **Guía** de inversión para principiantes.</li>
+                    <li>✅  **Soporte** continuo por 3 meses.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h3>Paso 1: Completa el Formulario</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono (opcional):</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">¿Cuál es tu principal meta financiera?</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="button primary">Enviar Solicitud</button>
+                    <p id="message"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Asesoría Financiera PRO. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
